@@ -1,0 +1,13 @@
+interface:
+  display_name: 新闻短视频编辑助手
+  short_description: Chinese news video editing and review workflow
+  default_prompt: 使用 $news-video-editor 帮我处理这条新闻素材，生成待审核的完整内容包。
+  icon_small: assets/icon.svg
+  icon_large: assets/icon.svg
+policy:
+  products:
+  - chatgpt
+  - codex
+  - api
+  - atlas
+  allow_implicit_invocation: true
